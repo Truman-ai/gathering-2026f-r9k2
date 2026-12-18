@@ -18,7 +18,9 @@
       "date": "2026-12-24",
       "time": "10:00",
       "numbered": true,
-      "title": {},
+      "title": {
+        "en": "Introduction"
+      },
       "topic": {},
       "duration": 60
     },
@@ -26,7 +28,9 @@
       "date": "2026-12-24",
       "time": "11:15",
       "numbered": true,
-      "title": {},
+      "title": {
+        "en": "Prepare to Meet Your God"
+      },
       "topic": {},
       "duration": 60
     },
@@ -34,7 +38,9 @@
       "date": "2026-12-24",
       "time": "19:30",
       "numbered": true,
-      "title": {},
+      "title": {
+        "en": "Eating and Drinking the Lord"
+      },
       "topic": {},
       "duration": 90
     },
@@ -42,7 +48,9 @@
       "date": "2026-12-25",
       "time": "10:00",
       "numbered": true,
-      "title": {},
+      "title": {
+        "en": "Repentance and Having a Good Conscience"
+      },
       "topic": {},
       "duration": 60
     },
@@ -50,7 +58,9 @@
       "date": "2026-12-25",
       "time": "11:15",
       "numbered": true,
-      "title": {},
+      "title": {
+        "en": "Willing to Be Change - Transformation"
+      },
       "topic": {},
       "duration": 60
     },
@@ -58,7 +68,9 @@
       "date": "2026-12-25",
       "time": "19:30",
       "numbered": true,
-      "title": {},
+      "title": {
+        "en": "New Heart and the Love of God"
+      },
       "topic": {},
       "duration": 90
     },
@@ -66,7 +78,9 @@
       "date": "2026-12-26",
       "time": "10:00",
       "numbered": true,
-      "title": {},
+      "title": {
+        "en": "Dealing with Pride and Self"
+      },
       "topic": {},
       "duration": 60
     },
@@ -74,7 +88,9 @@
       "date": "2026-12-26",
       "time": "11:15",
       "numbered": true,
-      "title": {},
+      "title": {
+        "en": "Train with the Holy Anointing to Be Perfected"
+      },
       "topic": {},
       "duration": 60
     },
@@ -82,7 +98,9 @@
       "date": "2026-12-26",
       "time": "19:30",
       "numbered": true,
-      "title": {},
+      "title": {
+        "en": "Do Not Love the World"
+      },
       "topic": {},
       "duration": 90
     },
@@ -90,7 +108,9 @@
       "date": "2026-12-27",
       "time": "10:00",
       "numbered": true,
-      "title": {},
+      "title": {
+        "en": "Having the Fear of God"
+      },
       "topic": {},
       "duration": 60
     },
@@ -98,7 +118,9 @@
       "date": "2026-12-27",
       "time": "11:15",
       "numbered": true,
-      "title": {},
+      "title": {
+        "en": "Conclusion"
+      },
       "topic": {},
       "duration": 60
     },
